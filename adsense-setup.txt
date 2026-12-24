@@ -1,0 +1,15 @@
+DAILYPLAY HUB – ADSENSE SETUP
+
+1. Replace every [Add your contact email...] placeholder with an email address you control.
+2. Publish all files to the root of your GitHub Pages repository.
+3. Make sure the website has original, useful content and works on mobile and desktop.
+4. Apply for AdSense and add/verify your site in the AdSense account.
+5. Do not add ad code until you have the exact code from your AdSense account. Paste the site-wide AdSense script into the <head> of index.html and the other content pages as instructed by AdSense.
+6. Paste each display ad unit code only in the clearly marked ad spaces on pages where there is useful content. Keep ads visually separate from buttons and game controls.
+7. Never reward or ask users to view/click AdSense ads. Never click your own ads or buy paid-to-click / traffic-exchange traffic.
+
+IMPORTANT
+- AdSense approval and earnings are not guaranteed.
+- This static GitHub Pages website has no real user accounts, server database, cash wallet or withdrawal system.
+- Game points are local browser scores only, with no monetary or redemption value.
+- The privacy policy is a starter template and must be updated to reflect the actual cookies, analytics, consent tools and ad services you use.

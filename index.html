@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Play free daily brain games, answer quick quizzes and track your personal points on DailyPlay Hub.">
+<title>DailyPlay Hub – Free Games, Quizzes & Daily Challenges</title>
+<link rel="stylesheet" href="style.css">
+<!-- AdSense site script: add the exact code supplied by your AdSense account after approval. -->
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">DailyPlay <span>Hub</span></a><nav><a href="#games">Games</a><a href="#challenges">Challenges</a><a href="about.html">About</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">A LITTLE FUN EVERY DAY</p><h1>Play. Learn.<br><span>Challenge yourself.</span></h1><p class="lead">Enjoy free mini-games, quick quizzes and daily brain challenges. Build your personal score as you play.</p><a class="button" href="#games">Explore games</a></div><div class="hero-card"><div class="orb">✦</div><p class="muted">YOUR PERSONAL SCORE</p><strong id="heroScore">0</strong><small>Points earned from games and quizzes</small></div></section>
+<section class="ad-wrap" aria-label="Advertisement"><span>Advertisement</span><div class="ad-placeholder">Ad space</div><!-- Place a standard AdSense display ad unit here only after approval. Never ask users to view/click ads for points. --></section>
+<section class="section" id="games"><div class="section-head"><div><p class="eyebrow">PICK YOUR CHALLENGE</p><h2>Mini Games</h2></div><p class="muted">Your score is for fun only. It has no cash value.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">🔢</div><h3>Number Guess</h3><p>Find the hidden number between 1 and 20 in as few tries as possible.</p><div class="game"><input id="guessInput" type="number" min="1" max="20" placeholder="Enter 1–20"><button id="guessBtn">Guess</button><p id="guessMsg" class="message">Ready? Make your first guess.</p></div></article>
+<article class="card"><div class="icon">🧠</div><h3>Quick Quiz</h3><p>Answer a short general knowledge question and test what you know.</p><div class="game"><p id="quizQuestion" class="question">Which planet is known as the Red Planet?</p><div id="quizOptions" class="options"><button data-answer="Earth">Earth</button><button data-answer="Mars">Mars</button><button data-answer="Venus">Venus</button></div><p id="quizMsg" class="message">Choose one answer.</p><button id="nextQuiz" class="secondary">Next question</button></div></article>
+<article class="card"><div class="icon">🧩</div><h3>Daily Riddle</h3><p>Think carefully and reveal the answer when you are ready.</p><div class="game"><p class="question">What has keys but cannot open locks?</p><button id="revealRiddle">Reveal answer</button><p id="riddleAnswer" class="message" hidden>A piano!</p></div></article>
+</div></section>
+<section class="ad-wrap"><span>Advertisement</span><div class="ad-placeholder">Ad space</div></section>
+<section class="section" id="challenges"><div class="section-head"><div><p class="eyebrow">KEEP YOUR MIND ACTIVE</p><h2>Daily Challenges</h2></div></div><div class="challenge"><div><h3>Today's focus</h3><p>Complete a quiz, solve the riddle and try the number game. Come back tomorrow for another challenge.</p></div><div class="scorebox"><span>My points</span><strong id="totalScore">0</strong><small>Non-cash game score</small></div></div></section>
+<section class="notice"><strong>About points:</strong> Points are personal game scores only. They cannot be exchanged, transferred, withdrawn or redeemed for cash, gift cards, products or services. No reward is given for viewing or clicking advertisements.</section>
+</main>
+<footer><div><a class="brand" href="index.html">DailyPlay <span>Hub</span></a><p class="muted">Free games and daily brain challenges.</p></div><div class="footlinks"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> DailyPlay Hub</small></footer>
+<script src="app.js"></script>
+</body></html>
